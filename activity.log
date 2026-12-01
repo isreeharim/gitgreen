@@ -4431,3 +4431,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-01 20:15:33 UTC] perf: optimize log append throughput [#63/72] [skip ci]
 [2026-12-01 20:28:52 UTC] fix(runtime): ensure clean record boundary [#64/72] [skip ci]
 [2026-12-01 20:31:40 UTC] docs(log): record daily performance statistics [#65/72] [skip ci]
+[2026-12-01 20:35:26 UTC] docs(ledger): document daily activity cycle [#66/72] [skip ci]
