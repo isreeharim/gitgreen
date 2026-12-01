@@ -4401,3 +4401,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-01 12:42:17 UTC] chore(activity): update daily activity metric [#33/72] [skip ci]
 [2026-12-01 12:46:07 UTC] perf(engine): optimize telemetry flush buffer [#34/72] [skip ci]
 [2026-12-01 12:46:44 UTC] build(ci): refresh routine build artifacts [#35/72] [skip ci]
+[2026-12-01 13:04:50 UTC] docs(ledger): document daily activity cycle [#36/72] [skip ci]
