@@ -4451,3 +4451,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-03 01:21:49 UTC] fix(runtime): ensure clean record boundary [#11/72] [skip ci]
 [2026-12-03 01:25:14 UTC] test: verify activity timestamp sequence [#12/72] [skip ci]
 [2026-12-03 01:26:27 UTC] style: reformat activity ledger entries [#13/72] [skip ci]
+[2026-12-03 01:30:07 UTC] docs(ledger): document daily activity cycle [#14/72] [skip ci]
