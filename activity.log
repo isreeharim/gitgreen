@@ -4723,3 +4723,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-06 12:39:37 UTC] style: format activity ledger records [#63/72] [skip ci]
 [2026-12-06 12:43:20 UTC] chore(cleanup): prune obsolete telemetry buffer [#64/72] [skip ci]
 [2026-12-06 12:43:45 UTC] style: reformat activity ledger entries [#65/72] [skip ci]
+[2026-12-06 12:44:30 UTC] refactor(sync): consolidate telemetry dispatch [#66/72] [skip ci]
