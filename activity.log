@@ -4681,3 +4681,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-06 05:18:57 UTC] docs: clarify daily workflow documentation [#21/72] [skip ci]
 [2026-12-06 05:23:17 UTC] docs(ledger): document daily activity cycle [#22/72] [skip ci]
 [2026-12-06 05:24:03 UTC] perf(engine): optimize telemetry flush buffer [#23/72] [skip ci]
+[2026-12-06 05:58:45 UTC] feat(stats): capture aggregated daily activity [#24/72] [skip ci]
