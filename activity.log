@@ -5003,3 +5003,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-10 14:34:58 UTC] test: verify activity timestamp sequence [#54/75] [skip ci]
 [2026-12-10 14:46:58 UTC] fix(data): normalize activity record formatting [#55/75] [skip ci]
 [2026-12-10 14:49:34 UTC] fix(runtime): ensure clean record boundary [#56/75] [skip ci]
+[2026-12-10 16:05:25 UTC] docs(ledger): document daily activity cycle [#57/75] [skip ci]
