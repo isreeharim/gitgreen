@@ -5235,3 +5235,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-13 17:36:53 UTC] fix(stream): stabilize activity journal sequence [#70/74] [skip ci]
 [2026-12-13 18:07:47 UTC] style(clean): organize activity journal entries [#71/74] [skip ci]
 [2026-12-13 18:15:05 UTC] style(clean): organize activity journal entries [#72/74] [skip ci]
+[2026-12-13 18:17:26 UTC] chore(cleanup): prune obsolete telemetry buffer [#73/74] [skip ci]
