@@ -5308,3 +5308,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-14 20:19:16 UTC] style(clean): organize activity journal entries [#69/73] [skip ci]
 [2026-12-14 20:23:47 UTC] fix(data): normalize activity record formatting [#70/73] [skip ci]
 [2026-12-14 20:27:38 UTC] perf(tracker): improve daily event indexing [#71/73] [skip ci]
+[2026-12-14 21:08:09 UTC] docs(ledger): document daily activity cycle [#72/73] [skip ci]
