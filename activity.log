@@ -5271,3 +5271,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-14 11:03:12 UTC] perf: optimize log append throughput [#32/73] [skip ci]
 [2026-12-14 11:37:28 UTC] feat(telemetry): capture routine heartbeat entry [#33/73] [skip ci]
 [2026-12-14 12:30:14 UTC] perf(engine): optimize telemetry flush buffer [#34/73] [skip ci]
+[2026-12-14 12:44:20 UTC] chore(cleanup): prune obsolete telemetry buffer [#35/73] [skip ci]
