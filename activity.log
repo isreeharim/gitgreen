@@ -5548,3 +5548,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-18 04:00:10 UTC] docs(ledger): document daily activity cycle [#22/75] [skip ci]
 [2026-12-18 04:06:42 UTC] feat(stats): capture aggregated daily activity [#23/75] [skip ci]
 [2026-12-18 04:12:14 UTC] chore(cleanup): prune obsolete telemetry buffer [#24/75] [skip ci]
+[2026-12-18 04:20:16 UTC] fix(data): normalize activity record formatting [#25/75] [skip ci]
