@@ -6097,3 +6097,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-25 10:26:08 UTC] chore(bench): checkpoint daily activity benchmark [#62/70] [skip ci]
 [2026-12-25 10:33:25 UTC] fix(runtime): ensure clean record boundary [#63/70] [skip ci]
 [2026-12-25 10:40:41 UTC] refactor(sync): consolidate telemetry dispatch [#64/70] [skip ci]
+[2026-12-25 10:42:10 UTC] perf(engine): optimize telemetry flush buffer [#65/70] [skip ci]
