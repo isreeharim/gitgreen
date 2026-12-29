@@ -6372,3 +6372,4 @@ Activity on 2026-09-30 11:46:54 UTC
 [2026-12-29 08:39:05 UTC] test: verify activity timestamp sequence [#49/75] [skip ci]
 [2026-12-29 08:48:37 UTC] fix(stream): stabilize activity journal sequence [#50/75] [skip ci]
 [2026-12-29 09:00:23 UTC] feat(stats): capture aggregated daily activity [#51/75] [skip ci]
+[2026-12-29 09:15:38 UTC] docs(ledger): document daily activity cycle [#52/75] [skip ci]
